@@ -17,7 +17,7 @@ function loadMeta(){
 }
 function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(meta));}catch(e){}}
 function lang(){return meta.settings.lang;}
-function t(key,vars){var s=I.STR[lang()][key];return I.fmt(s==null?key:s,vars);}
+function t(key,vars){var s=I.STR[lang()][key];if(s==null)return key;return typeof s==='string'?I.fmt(s,vars):s;}
 function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function nameOf(obj){return lang()==='ja'?obj.ja:obj.en;}
 function run(){return meta.run;}
