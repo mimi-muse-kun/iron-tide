@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IRON TIDE — Fleet Deckbuilder</title>
+<meta name="description" content="IRON TIDE is a roguelike deckbuilding card battler. Command a flagship, build your deck across 3 acts of branching sectors, and sink the Tide Sovereign. English / Japanese.">
+<meta property="og:title" content="IRON TIDE — Fleet Deckbuilder">
+<meta property="og:description" content="Build your fleet. Ride the iron tide. Sink the Sovereign. A roguelike deckbuilder in your browser.">
+<meta property="og:image" content="og.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M10 70 L90 70 L78 88 L24 88 Z' fill='%232b6cb0'/%3E%3Crect x='38' y='44' width='26' height='26' fill='%23e8b34b'/%3E%3Cpath d='M51 44 L51 14 L76 38 L51 38' fill='%23e2e8f0'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="sea-bg" aria-hidden="true">
+  <svg class="waves" viewBox="0 0 1440 320" preserveAspectRatio="none">
+    <path class="wave w1" d="M0,160 C240,110 480,210 720,160 C960,110 1200,210 1440,160 L1440,320 L0,320 Z"/>
+    <path class="wave w2" d="M0,210 C240,160 480,260 720,210 C960,160 1200,260 1440,210 L1440,320 L0,320 Z"/>
+    <path class="wave w3" d="M0,260 C240,220 480,300 720,260 C960,220 1200,300 1440,260 L1440,320 L0,320 Z"/>
+  </svg>
+  <div class="stars"></div>
+</div>
+
+<header id="topbar">
+  <div class="brand">
+    <svg class="brand-ship" viewBox="0 0 100 100" aria-hidden="true">
+      <path d="M8 68 L92 68 L80 88 L22 88 Z" fill="#2b6cb0"/>
+      <rect x="36" y="42" width="28" height="26" rx="3" fill="#e8b34b"/>
+      <path d="M50 42 L50 10 L78 36 L50 36" fill="#e2e8f0"/>
+      <path d="M46 42 L46 18 L26 36 L46 36" fill="#a0c4e8"/>
+    </svg>
+    <div>
+      <div class="brand-title">IRON TIDE</div>
+      <div class="brand-sub" id="brand-sub">Fleet Deckbuilder</div>
+    </div>
+  </div>
+  <div id="hud" class="hud" hidden></div>
+  <nav class="top-actions">
+    <button id="btn-lang" class="chip-btn" type="button">日本語</button>
+    <button id="btn-sound" class="chip-btn" type="button" aria-pressed="false">🔇</button>
+    <button id="btn-help" class="chip-btn" type="button">?</button>
+    <a class="chip-btn" id="link-more" href="https://mimi-muse-kun.github.io/links/" target="_blank" rel="noopener">More games</a>
+  </nav>
+</header>
+
+<main id="app" tabindex="-1"></main>
+
+<div id="toast-zone" aria-live="polite"></div>
+<div id="modal-root"></div>
+
+<footer id="footer">
+  <span id="footer-hint"></span>
+  <a href="https://mimi-muse-kun.github.io/links/" target="_blank" rel="noopener" id="footer-more">More games</a>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
