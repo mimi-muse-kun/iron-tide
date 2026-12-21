@@ -156,7 +156,9 @@ function updateHUD(){
   document.documentElement.lang=lang();
   if(r&&screen!=='home'){
     hud.hidden=false;
-    hud.innerHTML='<span class="stat">❤ <b>'+r.hp+'/'+r.maxHp+'</b></span>'+
+    var dispHp=(screen==='battle'&&battle)?battle.player.hp:r.hp;
+    var dispMax=(screen==='battle'&&battle)?battle.player.maxHp:r.maxHp;
+    hud.innerHTML='<span class="stat">❤ <b>'+dispHp+'/'+dispMax+'</b></span>'+
       '<span class="stat">🪙 <b>'+r.gold+'</b></span>'+
       '<span class="stat">'+t('act')+' <b>'+r.act+'/3</b></span>'+
       '<span class="stat">⚙ <b>'+meta.salvage+'</b></span>'+
